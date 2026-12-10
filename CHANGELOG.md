@@ -2,6 +2,10 @@
 
 Semver. Newest on top.
 
+## v0.1.2 (2026-12-10)
+
+- Release archives carry a build-provenance attestation, so the Homebrew tap can verify them.
+
 ## v0.1.0 (2026-04-28)
 
 Initial release. Extracted from rest-mail-server into a standalone repo.
